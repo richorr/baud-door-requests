@@ -1,0 +1,62 @@
+name: Hosted door request
+description: Ask for hosted Baud Games door access for your BBS.
+title: "Hosted door request: <board name>"
+labels: ["request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. **Do not post passwords, keys, secrets or private contact details.**
+        Connection details are sent to you privately after approval.
+  - type: input
+    id: board
+    attributes:
+      label: Board name
+    validations:
+      required: true
+  - type: input
+    id: software
+    attributes:
+      label: BBS software and version
+      placeholder: e.g. Mystic 1.12 A49, Synchronet 3.20
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system the BBS runs on
+      placeholder: e.g. Windows 11 x64, Ubuntu 24.04
+    validations:
+      required: true
+  - type: input
+    id: address
+    attributes:
+      label: Address callers use to reach your board (optional)
+      description: Needed only if you want to be listed as a member board.
+      placeholder: bbs.example.com:23 (Telnet)
+  - type: dropdown
+    id: listing
+    attributes:
+      label: List your board in the public member directory?
+      description: Listed boards are verified by a test call first.
+      options:
+        - "Yes, list my board"
+        - "No, keep it unlisted"
+    validations:
+      required: true
+  - type: textarea
+    id: contact
+    attributes:
+      label: How should we reach you privately?
+      description: Name the channel only (e.g. "email on my GitHub profile", "netmail"). Don't post the address here unless you are happy for it to be public.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmations
+      options:
+        - label: I run this board (or have the sysop's permission to request access).
+          required: true
+        - label: I have not posted any password, key or secret in this issue.
+          required: true
