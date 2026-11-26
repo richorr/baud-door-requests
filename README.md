@@ -1,8 +1,9 @@
 # Baud Games hosted door requests
 
-Run a BBS and want Baud Games doors on it without installing anything? Open a
-request here. One approved request gives your board access to every hosted
-Baud Games door, including ones added later. You add one menu entry per game.
+Run a BBS and want hosted Baud Games doors on it? Open a request here. On
+supported BBS software there is usually nothing extra to install; we confirm
+what your software needs before setting you up. One registration covers the
+hosted doors your board is eligible for. You add one menu entry per game.
 
 **[Request hosted door access](../../issues/new?template=hosted-door-request.yml)**
 

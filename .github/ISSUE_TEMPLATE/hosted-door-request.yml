@@ -32,7 +32,7 @@ body:
     id: address
     attributes:
       label: Address callers use to reach your board (optional)
-      description: Needed only if you want to be listed as a member board.
+      description: Needed only if you want to be listed as a member board. Leave blank if you choose to stay unlisted.
       placeholder: bbs.example.com:23 (Telnet)
   - type: dropdown
     id: listing
@@ -48,7 +48,7 @@ body:
     id: contact
     attributes:
       label: How should we reach you privately?
-      description: Name the channel only (e.g. "email on my GitHub profile", "netmail"). Don't post the address here unless you are happy for it to be public.
+      description: Name the channel only (e.g. "email on my GitHub profile", "netmail"). Do not post email addresses, phone numbers or other contact details here.
     validations:
       required: true
   - type: checkboxes
